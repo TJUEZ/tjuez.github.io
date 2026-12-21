@@ -1,14 +1,26 @@
 {
-	"cuteleaf/firefly": {
-		"description": "🍀Firefly, fresh and aesthetic Astro blog theme template. ",
-		"language": "Astro",
-		"avatarUrl": "https://avatars.githubusercontent.com/u/43440669?v=4",
+	"tjuez/eza2t": {
+		"description": "完全离线的实时字幕 · Offline real-time speech-to-subtitles, no cloud, no upload",
+		"language": "Python",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/99857729?v=4",
 		"license": "MIT"
 	},
-	"saicaca/fuwari": {
-		"description": "✨A static blog template built with Astro. ",
-		"language": "Astro",
-		"avatarUrl": "https://avatars.githubusercontent.com/u/25200299?v=4",
-		"license": "MIT"
+	"tjuez/kos-mem-dsh": {
+		"description": "DeepSeek Harness 记忆插件 · Host-side memory plugin: cross-session persistence, auto-capture, versioned preferences",
+		"language": "JavaScript",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/99857729?v=4",
+		"license": null
+	},
+	"tjuez/lymem": {
+		"description": "麟忆尽智 · Agentic-RAG layered memory for OS agents: version-chain conflict resolution, hybrid retrieval, natural-language forgetting (Rust)",
+		"language": "Rust",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/99857729?v=4",
+		"license": null
+	},
+	"tjuez/unai": {
+		"description": "墨审 · AIGC 中文文本检测 · Deep-learning detector for AI-generated Chinese text",
+		"language": "TypeScript",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/99857729?v=4",
+		"license": null
 	}
 }
