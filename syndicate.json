@@ -1,0 +1,9 @@
+{
+	"cuda-gdb-clangd": {
+		"hash": "ce8454ff5a420469",
+		"platforms": {
+			"zhihu": "2026-12-23",
+			"csdn": "2026-12-23"
+		}
+	}
+}
